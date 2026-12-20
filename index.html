@@ -1,0 +1,29 @@
+<!-- path: huptcha/index.html -->
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HUPTCHA Docs</title>
+  </head>
+  <body>
+    <main>
+      <h1>HUPTCHA</h1>
+      <p>Cloudflare Pages 向けの導入ガイドと埋め込み例です。</p>
+
+      <section>
+        <h2>v1（動画＋巻き戻し検証）</h2>
+        <pre><code>&lt;link rel="stylesheet" href="https://huptcha-api.workers.dev/api/style.css"&gt;
+&lt;div class="huptcha" data-version="v1" data-sitekey="pub_xxx"&gt;&lt;/div&gt;
+&lt;script src="https://huptcha-api.workers.dev/api/v1.js" async defer&gt;&lt;/script&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>v2（動画＋行動4シグナル・救済・ミス緩和）</h2>
+        <pre><code>&lt;link rel="stylesheet" href="https://huptcha-api.workers.dev/api/style.css"&gt;
+&lt;div class="huptcha" data-version="v2" data-sitekey="pub_xxx"&gt;&lt;/div&gt;
+&lt;script src="https://huptcha-api.workers.dev/api/v2.js" async defer&gt;&lt;/script&gt;</code></pre>
+      </section>
+    </main>
+  </body>
+</html>
