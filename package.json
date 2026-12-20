@@ -1,0 +1,15 @@
+<!-- path: huptcha/package.json -->
+{
+  "name": "huptcha-docs",
+  "private": true,
+  "version": "0.1.0",
+  "description": "HUPTCHA documentation and embed examples for Cloudflare Pages",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
